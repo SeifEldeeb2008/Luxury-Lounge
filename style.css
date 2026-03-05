@@ -1,0 +1,259 @@
+/* Overall luxurious and comfortable styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Playfair Display', serif;
+    background: linear-gradient(to bottom, #1a1a1a, #2c2c2c);
+    color: #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.container {
+    max-width: 800px;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    text-align: center;
+    animation: slideUp 1s ease-out;
+}
+
+@keyframes slideUp {
+    from { transform: translateY(50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+h1 {
+    font-size: 3em;
+    color: #d4af37;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+#playlist-container {
+    background: #333333;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#current-track {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    color: #d4af37;
+}
+
+#search-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    background: #222222;
+    color: #e0e0e0;
+    font-family: 'Playfair Display', serif;
+}
+
+#playlist {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#playlist li {
+    padding: 10px;
+    margin: 5px 0;
+    background: #444444;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    color: #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#playlist li:hover, #playlist li.active {
+    background: #d4af37;
+    color: #1a1a1a;
+    transform: scale(1.02);
+}
+
+#playlist li .remove-btn, #playlist li .remove-playlist-btn {
+    background: #b8962e;
+    color: #1a1a1a;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+    margin-left: 10px;
+    transition: background 0.3s ease;
+}
+
+#playlist li .remove-btn:hover, #playlist li .remove-playlist-btn:hover {
+    background: #d4af37;
+}
+
+audio {
+    width: 100%;
+    margin-top: 20px;
+    outline: none;
+    border-radius: 5px;
+}
+
+.controls button {
+    background: #d4af37;
+    color: #1a1a1a;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Playfair Display', serif;
+    font-size: 1em;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.controls button:hover {
+    background: #b8962e;
+    box-shadow: 0 0 10px #d4af37;
+}
+
+.controls button.active {
+    background: #b8962e;
+}
+
+.upload-section {
+    margin-top: 20px;
+    padding: 15px;
+    background: #444444;
+    border-radius: 10px;
+}
+
+.upload-section h3 {
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+.upload-section input[type="file"],
+.upload-section input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #555555;
+    border-radius: 5px;
+    background: #222222;
+    color: #e0e0e0;
+}
+
+.upload-section button {
+    background: #d4af37;
+    color: #1a1a1a;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.upload-section button:hover {
+    background: #b8962e;
+}
+
+.playlist-controls {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.playlist-controls select {
+    padding: 10px;
+    background: #222222;
+    color: #e0e0e0;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    font-family: 'Playfair Display', serif;
+}
+
+.playlist-controls button {
+    background: #d4af37;
+    color: #1a1a1a;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.playlist-controls button:hover {
+    background: #b8962e;
+}
+
+.playlist-controls button:disabled {
+    background: #444444;
+    cursor: not-allowed;
+}
+
+#all-tracks-container {
+    margin-top: 30px;
+    background: #333333;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+#all-tracks {
+    list-style: none;
+    padding: 0;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#all-tracks li {
+    padding: 10px;
+    margin: 5px 0;
+    background: #444444;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #e0e0e0;
+}
+
+#all-tracks li .add-btn {
+    background: #d4af37;
+    color: #1a1a1a;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#all-tracks li .add-btn:hover {
+    background: #b8962e;
+}

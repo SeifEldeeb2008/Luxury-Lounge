@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Lounge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Your Luxury Lounge</h1>
+        <p>Indulge in a space designed for ultimate comfort and elegance. Relax your eyes with our soft, dark palette while feeling the opulence of golden accents.</p>
+        
+        <div id="playlist-container">
+            <h2>Your Personal Playlist</h2>
+
+            <!-- Playlist Controls -->
+            <div class="playlist-controls">
+                <select id="playlist-select"></select>
+                <button id="create-playlist-btn">Create Playlist</button>
+                <button id="rename-playlist-btn">Rename Playlist</button>
+            </div>
+
+            <div id="current-track">Now Playing: None</div>
+            
+            <input type="text" id="search-input" placeholder="Search tracks...">
+            
+            <ul id="playlist"></ul>
+            
+            <audio id="audio-player" controls></audio>
+            
+            <div class="controls">
+                <button id="prev-btn">Previous</button>
+                <button id="shuffle-btn">Shuffle</button>
+                <button id="repeat-btn">Repeat</button>
+                <button id="next-btn">Next</button>
+            </div>
+
+            <!-- Upload Section -->
+            <div class="upload-section">
+                <h3>Upload New Music</h3>
+                <input type="file" id="file-upload" multiple accept="audio/*">
+                <button id="upload-btn">Upload Files</button>
+                <input type="text" id="url-input" placeholder="Enter audio URL (e.g., https://example.com/song.mp3)">
+                <button id="add-url-btn">Add from URL</button>
+            </div>
+
+            <!-- All Tracks Section for Adding -->
+            <div id="all-tracks-container">
+                <h3>All Tracks</h3>
+                <ul id="all-tracks"></ul>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
